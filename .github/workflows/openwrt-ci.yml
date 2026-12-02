@@ -59,7 +59,6 @@ jobs:
       - name: Add Custom Plugins
         run: |
           cd package
-          git clone https://github.com/jerrykuku/luci-app-argon-config.git 
           git clone https://github.com/tty228/luci-app-wechatpush.git
           git clone https://github.com/xiaorouji/openwrt-passwall-packages passwall-packages
           rm -rf /feeds/luci/luci-app-ddns-go
@@ -153,7 +152,6 @@ jobs:
           # CONFIG_PACKAGE_libudns is not set
           # CONFIG_PACKAGE_libyaml is not set
           # CONFIG_PACKAGE_lua-neturl is not set
-          CONFIG_PACKAGE_luci-app-argon-config=y
           # CONFIG_PACKAGE_luci-app-autoreboot is not set
           # CONFIG_PACKAGE_luci-app-ddns is not set
           CONFIG_PACKAGE_luci-app-ddns-go=y
@@ -168,7 +166,6 @@ jobs:
           # CONFIG_PACKAGE_luci-app-vsftpd is not set
           CONFIG_PACKAGE_luci-app-wechatpush=y
           # CONFIG_PACKAGE_luci-app-wol is not set
-          CONFIG_PACKAGE_luci-i18n-argon-config-zh-cn=y
           CONFIG_PACKAGE_luci-i18n-ddns-go-zh-cn=y
           CONFIG_PACKAGE_luci-i18n-filebrowser-go-zh-cn=y
           CONFIG_PACKAGE_luci-i18n-passwall-zh-cn=y
@@ -176,7 +173,7 @@ jobs:
           CONFIG_PACKAGE_luci-i18n-wechatpush-zh-cn=y
           # CONFIG_PACKAGE_luci-lib-chartjs is not set
           CONFIG_PACKAGE_luci-proto-wireguard=y
-          CONFIG_PACKAGE_luci-theme-argon=y
+          # CONFIG_PACKAGE_luci-theme-argon=y
           # CONFIG_PACKAGE_lyaml is not set
           CONFIG_PACKAGE_nftables-json=y
           # CONFIG_PACKAGE_nlbwmon is not set
